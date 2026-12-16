@@ -6,7 +6,7 @@ I have a server named SpaceMC. [(Discord)](https://dc.spmc.tk)
 
 I use [languages](https://github.com/ckclol/ckclol/blob/main/language.md) like:
 - Lua
-- Java
+- Java / Kotlin
 - TypeScript
 
 Most used package: [@bdsx/economy](https://www.npmjs.com/package/@bdsx/economy)
